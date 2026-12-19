@@ -9,7 +9,7 @@ Tools, stack guides, learning and services for building software with coding age
 - [Stack Menu](https://stack.menu/) ([source](https://github.com/KogenWorks/stack.menu)) - Tools and guidance for choosing, building with and reconsidering an application stack.
 - [elixir.menu](https://elixir.menu/) ([source](https://github.com/KogenWorks/elixir.menu)) - An independent guide to tools for Elixir applications.
 - [Vibe Coding for Adults](https://vibecodingforadults.com/) ([source](https://github.com/KogenWorks/vibecodingforadults.com)) - Hands-on course and ebook for building and testing real apps with coding agents.
-- [Who Does AI?](https://whodoes.ai/) - Directory and comparison of AI tools and services.
+- [Who Does AI?](https://whodoes.ai/) - Private introductions between teams with AI work and practitioners.
 
 ## Contact
 
